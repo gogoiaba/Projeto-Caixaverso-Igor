@@ -1,0 +1,30 @@
+.banner {
+  background-image: linear-gradient(rgba(149, 1, 50, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../imagens/banner.jpg");
+  background-repeat: no-repeat;
+  background-position-x: center;
+  background-size: cover;
+  background-position-y: center;
+  padding: 60px 20px;
+  color: var(--branco-gelo);
+}
+
+.banner h1 {
+  font-family: "PoppinsBold";
+  font-size: 2rem;
+}
+
+.banner p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.autor:hover {
+  color: var(--rosa-neon);
+}
+
+.autor {
+  margin-top: -8px;
+  font-size: 1rem;
+  display: block;
+}

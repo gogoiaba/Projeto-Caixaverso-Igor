@@ -1,0 +1,67 @@
+main {
+  max-width: 1400px;
+  background-color: var(--branco-gelo);
+  margin: auto;
+}
+
+main > h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin: 2rem 0;
+  color: var(--rosa-neon);
+}
+
+.card {
+  background-color: var(--branco-gelo);
+  border-radius: 10px;
+  box-shadow: 2px 2px 8px rgba(17, 24, 39, 0.3);
+  overflow: hidden;
+  flex: 1 1 48%;
+}
+
+.card:hover {
+  transform: scale(1.004);
+  position: relative;
+  bottom: 0.08rem;
+  transform: 0.8seg ease;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.produtos {
+  max-width: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  margin: 0 auto;
+}
+
+.descricao-produto {
+  height: 5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.descricao-produto h3 {
+  margin: 1rem 0 0 1rem;
+}
+
+.descricao-produto p {
+  margin: 0 0 0 1rem;
+}
+
+main > p {
+  font-size: 1rem;
+  text-align: center;
+  margin: 2rem auto;
+  color: var(--preto-carvao);
+  max-width: 80%;
+}

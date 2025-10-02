@@ -1,0 +1,93 @@
+.formulario {
+  margin: 1rem auto 0 auto;
+  max-width: 98%;
+}
+
+.formulario legend {
+  font-size: 1.5rem;
+  margin-left: 1rem;
+  color: var(--azul-profundo);
+}
+
+.formulario fieldset {
+  border: 1px solid var(--turquesa-claro);
+  border-radius: 5px;
+}
+
+.formulario-bloco {
+  margin: 0.5rem 0 1rem 2rem;
+}
+
+.titulo-input {
+  font-size: 1rem;
+}
+
+.formulario-bloco input {
+  margin: 0.2rem 0 1rem 0;
+  height: 3rem;
+  min-width: 40%;
+  font-size: 1rem;
+  padding: 0.6rem 0.8rem;
+  color: var(--preto-carvao);
+  border-radius: 4px;
+  border: 1px solid var(--turquesa-claro);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.formulario-bloco input::placeholder {
+  color: var(--cinza-suave);
+  opacity: 0.85;
+}
+
+.formulario-bloco input:focus {
+  border-color: var(--azul-profundo);
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+  outline: none;
+}
+
+.formulario-bloco-radius {
+  margin: 1rem 0 1rem 1rem;
+}
+
+.formulario-bloco-radius label {
+  font-size: 1rem;
+}
+
+.formulario-bloco-radius input {
+  margin-left: 1rem;
+}
+
+.formulario-bloco-confirmacao {
+  margin: 1rem 0 1rem 2rem;
+}
+
+.formulario-bloco-confirmacao label {
+  font-size: 1.2rem;
+}
+
+.formulario-bloco-confirmacao div {
+  display: flex;
+  align-items: center;
+}
+
+.formulario-bloco-confirmacao p {
+  margin-left: 0.5rem;
+}
+
+.formulario-bloco-confirmacao button {
+  height: 3rem;
+  width: 8rem;
+  background-color: var(--roxo-magenta);
+  color: var(--preto-carvao);
+  margin-right: 1.2rem;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 5px;
+}
+
+.formulario-bloco-confirmacao button:hover {
+  background-color: var(--rosa-neon);
+  color: var(--branco-gelo);
+  cursor: pointer;
+}

@@ -1,0 +1,36 @@
+.precos {
+  background-color: var(--roxo-magenta);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 2px 2px 8px rgba(17, 24, 39, 0.3);
+}
+
+.precos table {
+  border-spacing: 0;
+  border-collapse: separate;
+  border-spacing: 5px;
+  margin: 1.5rem auto;
+  width: 75%;
+}
+
+.precos th,
+.precos td {
+  padding: 1rem;
+  border-radius: 5px;
+  vertical-align: middle;
+  text-align: center;
+  box-shadow: 2px 2px 4px rgba(17, 24, 39, 0.1);
+}
+
+.precos th {
+  background-color: var(--rosa-neon);
+  color: var(--branco-gelo);
+  font-size: 1.5rem;
+}
+
+.precos td {
+  background-color: var(--branco-gelo);
+  color: var(--preto-carvao);
+  font-size: 1.2rem;
+}

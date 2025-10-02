@@ -1,0 +1,39 @@
+.menu {
+  background-color: var(--branco-gelo);
+  border-bottom: 1px solid var(--cinza-suave);
+  padding: 15px 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.menu h1 {
+  font-family: "PoppinsBold";
+}
+.menu-lista ol {
+  list-style-type: none;
+  margin: 10px;
+}
+.menu-lista li {
+  display: inline;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.menu-lista li:hover {
+  background-color: var(--rosa-neon);
+  color: var(--branco-gelo);
+  cursor: pointer;
+}
+
+.menu-logo h1 {
+  margin-left: 1rem;
+}
+.menu {
+  align-items: center;
+}
+
+@media (max-width: 524px) {
+  .menu {
+    flex-direction: column;
+  }
+}

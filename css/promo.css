@@ -1,0 +1,63 @@
+/* backdrop em tela cheia */
+.modal-backdrop {
+  position: fixed; /* cobre a tela toda */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0; /* cobre a tela toda  */
+  background: rgba(0, 0, 0, 0.5);
+  display: block; /* escondido por padrão */
+  z-index: 2000;
+}
+
+/* caixa do modal */
+.modal-promo {
+  position: fixed; /* centralizado absoluto na viewport */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* desloca metade do tamanho */
+  width: min(90vw, 500px);
+  background: #fff;
+  color: #222;
+  font-size: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  padding: 20px;
+}
+
+/* botão fechar */
+.modal-promo .close {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 10%;
+}
+
+.close:hover {
+  background-color: var(--rosa-neon);
+  color: var(--branco-gelo);
+}
+
+/* botão que abre o modal */
+.btn-promo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 0;
+  cursor: pointer;
+}
+.btn-promo:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
